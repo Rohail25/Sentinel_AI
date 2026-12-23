@@ -1,0 +1,13 @@
+{
+  "candidate": "candidate-demo-bad",
+  "metrics": {
+    "accuracy": 0.25,
+    "macro_f1": 0.2
+  },
+  "thresholds": {
+    "accuracy": 0.8,
+    "macro_f1": 0.75
+  },
+  "gate": "BLOCKED",
+  "active_release_unchanged": true
+}

@@ -1,0 +1,339 @@
+{
+  "requests": 40,
+  "errors": 0,
+  "error_rate": 0.0,
+  "p95_latency_ms": 25.028,
+  "drift_detected": true,
+  "alerts": [
+    "INPUT_DRIFT_DETECTED"
+  ],
+  "drift_details": {
+    "reference_mean_tokens": 6.65,
+    "current_mean_tokens": 58,
+    "relative_change": 7.722,
+    "threshold": 0.75
+  },
+  "simulated_requests": [
+    {
+      "request_id": "sim-001",
+      "model_version": "baseline",
+      "status": "success",
+      "latency_ms": 13.8,
+      "input_chars": 36,
+      "input_tokens": 7
+    },
+    {
+      "request_id": "sim-002",
+      "model_version": "baseline",
+      "status": "success",
+      "latency_ms": 10.168,
+      "input_chars": 41,
+      "input_tokens": 7
+    },
+    {
+      "request_id": "sim-003",
+      "model_version": "baseline",
+      "status": "success",
+      "latency_ms": 20.67,
+      "input_chars": 41,
+      "input_tokens": 7
+    },
+    {
+      "request_id": "sim-004",
+      "model_version": "baseline",
+      "status": "success",
+      "latency_ms": 8.521,
+      "input_chars": 46,
+      "input_tokens": 9
+    },
+    {
+      "request_id": "sim-005",
+      "model_version": "baseline",
+      "status": "success",
+      "latency_ms": 18.254,
+      "input_chars": 27,
+      "input_tokens": 6
+    },
+    {
+      "request_id": "sim-006",
+      "model_version": "baseline",
+      "status": "success",
+      "latency_ms": 14.679,
+      "input_chars": 35,
+      "input_tokens": 6
+    },
+    {
+      "request_id": "sim-007",
+      "model_version": "baseline",
+      "status": "success",
+      "latency_ms": 8.218,
+      "input_chars": 38,
+      "input_tokens": 6
+    },
+    {
+      "request_id": "sim-008",
+      "model_version": "baseline",
+      "status": "success",
+      "latency_ms": 17.656,
+      "input_chars": 37,
+      "input_tokens": 7
+    },
+    {
+      "request_id": "sim-009",
+      "model_version": "baseline",
+      "status": "success",
+      "latency_ms": 7.787,
+      "input_chars": 36,
+      "input_tokens": 8
+    },
+    {
+      "request_id": "sim-010",
+      "model_version": "baseline",
+      "status": "success",
+      "latency_ms": 16.107,
+      "input_chars": 37,
+      "input_tokens": 6
+    },
+    {
+      "request_id": "sim-011",
+      "model_version": "baseline",
+      "status": "success",
+      "latency_ms": 8.467,
+      "input_chars": 28,
+      "input_tokens": 5
+    },
+    {
+      "request_id": "sim-012",
+      "model_version": "baseline",
+      "status": "success",
+      "latency_ms": 8.905,
+      "input_chars": 34,
+      "input_tokens": 6
+    },
+    {
+      "request_id": "sim-013",
+      "model_version": "baseline",
+      "status": "success",
+      "latency_ms": 15.915,
+      "input_chars": 36,
+      "input_tokens": 8
+    },
+    {
+      "request_id": "sim-014",
+      "model_version": "baseline",
+      "status": "success",
+      "latency_ms": 24.364,
+      "input_chars": 38,
+      "input_tokens": 7
+    },
+    {
+      "request_id": "sim-015",
+      "model_version": "baseline",
+      "status": "success",
+      "latency_ms": 9.6,
+      "input_chars": 24,
+      "input_tokens": 6
+    },
+    {
+      "request_id": "sim-016",
+      "model_version": "baseline",
+      "status": "success",
+      "latency_ms": 11.688,
+      "input_chars": 37,
+      "input_tokens": 5
+    },
+    {
+      "request_id": "sim-017",
+      "model_version": "baseline",
+      "status": "success",
+      "latency_ms": 20.176,
+      "input_chars": 34,
+      "input_tokens": 6
+    },
+    {
+      "request_id": "sim-018",
+      "model_version": "baseline",
+      "status": "success",
+      "latency_ms": 26.902,
+      "input_chars": 37,
+      "input_tokens": 8
+    },
+    {
+      "request_id": "sim-019",
+      "model_version": "baseline",
+      "status": "success",
+      "latency_ms": 19.119,
+      "input_chars": 31,
+      "input_tokens": 6
+    },
+    {
+      "request_id": "sim-020",
+      "model_version": "baseline",
+      "status": "success",
+      "latency_ms": 15.33,
+      "input_chars": 34,
+      "input_tokens": 7
+    },
+    {
+      "request_id": "sim-021",
+      "model_version": "candidate",
+      "status": "success",
+      "latency_ms": 27.501,
+      "input_chars": 29,
+      "input_tokens": 4
+    },
+    {
+      "request_id": "sim-022",
+      "model_version": "candidate",
+      "status": "success",
+      "latency_ms": 7.978,
+      "input_chars": 35,
+      "input_tokens": 6
+    },
+    {
+      "request_id": "sim-023",
+      "model_version": "candidate",
+      "status": "success",
+      "latency_ms": 25.028,
+      "input_chars": 32,
+      "input_tokens": 7
+    },
+    {
+      "request_id": "sim-024",
+      "model_version": "candidate",
+      "status": "success",
+      "latency_ms": 13.082,
+      "input_chars": 28,
+      "input_tokens": 6
+    },
+    {
+      "request_id": "sim-025",
+      "model_version": "candidate",
+      "status": "success",
+      "latency_ms": 10.029,
+      "input_chars": 36,
+      "input_tokens": 7
+    },
+    {
+      "request_id": "sim-026",
+      "model_version": "candidate",
+      "status": "success",
+      "latency_ms": 9.474,
+      "input_chars": 41,
+      "input_tokens": 7
+    },
+    {
+      "request_id": "sim-027",
+      "model_version": "candidate",
+      "status": "success",
+      "latency_ms": 13.478,
+      "input_chars": 41,
+      "input_tokens": 7
+    },
+    {
+      "request_id": "sim-028",
+      "model_version": "candidate",
+      "status": "success",
+      "latency_ms": 24.139,
+      "input_chars": 46,
+      "input_tokens": 9
+    },
+    {
+      "request_id": "sim-029",
+      "model_version": "candidate",
+      "status": "success",
+      "latency_ms": 10.795,
+      "input_chars": 27,
+      "input_tokens": 6
+    },
+    {
+      "request_id": "sim-030",
+      "model_version": "candidate",
+      "status": "success",
+      "latency_ms": 19.214,
+      "input_chars": 35,
+      "input_tokens": 6
+    },
+    {
+      "request_id": "sim-031",
+      "model_version": "candidate",
+      "status": "success",
+      "latency_ms": 20.417,
+      "input_chars": 38,
+      "input_tokens": 6
+    },
+    {
+      "request_id": "sim-032",
+      "model_version": "candidate",
+      "status": "success",
+      "latency_ms": 14.82,
+      "input_chars": 37,
+      "input_tokens": 7
+    },
+    {
+      "request_id": "sim-033",
+      "model_version": "candidate",
+      "status": "success",
+      "latency_ms": 18.503,
+      "input_chars": 36,
+      "input_tokens": 8
+    },
+    {
+      "request_id": "sim-034",
+      "model_version": "candidate",
+      "status": "success",
+      "latency_ms": 8.319,
+      "input_chars": 37,
+      "input_tokens": 6
+    },
+    {
+      "request_id": "sim-035",
+      "model_version": "candidate",
+      "status": "success",
+      "latency_ms": 8.252,
+      "input_chars": 28,
+      "input_tokens": 5
+    },
+    {
+      "request_id": "sim-036",
+      "model_version": "candidate",
+      "status": "success",
+      "latency_ms": 11.325,
+      "input_chars": 34,
+      "input_tokens": 6
+    },
+    {
+      "request_id": "sim-037",
+      "model_version": "candidate",
+      "status": "success",
+      "latency_ms": 21.288,
+      "input_chars": 36,
+      "input_tokens": 8
+    },
+    {
+      "request_id": "sim-038",
+      "model_version": "candidate",
+      "status": "success",
+      "latency_ms": 15.979,
+      "input_chars": 38,
+      "input_tokens": 7
+    },
+    {
+      "request_id": "sim-039",
+      "model_version": "candidate",
+      "status": "success",
+      "latency_ms": 13.597,
+      "input_chars": 24,
+      "input_tokens": 6
+    },
+    {
+      "request_id": "sim-040",
+      "model_version": "candidate",
+      "status": "success",
+      "latency_ms": 19.297,
+      "input_chars": 37,
+      "input_tokens": 5
+    }
+  ],
+  "note": "Synthetic monitoring demonstration; latency is simulated and not a production benchmark."
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "text": "I love this product, it is excellent",
+    "label": "positive"
+  },
+  {
+    "id": 2,
+    "text": "The support team was helpful and friendly",
+    "label": "positive"
+  },
+  {
+    "id": 3,
+    "text": "This is a fantastic and smooth experience",
+    "label": "positive"
+  },
+  {
+    "id": 4,
+    "text": "The delivery was fast and the quality is great",
+    "label": "positive"
+  },
+  {
+    "id": 5,
+    "text": "I am happy with the service",
+    "label": "positive"
+  },
+  {
+    "id": 6,
+    "text": "Perfect, easy to use, and wonderful",
+    "label": "positive"
+  },
+  {
+    "id": 7,
+    "text": "I would recommend this amazing product",
+    "label": "positive"
+  },
+  {
+    "id": 8,
+    "text": "The app works well and feels pleasant",
+    "label": "positive"
+  },
+  {
+    "id": 9,
+    "text": "This is the best service I have used",
+    "label": "positive"
+  },
+  {
+    "id": 10,
+    "text": "The experience was good and enjoyable",
+    "label": "positive"
+  },
+  {
+    "id": 11,
+    "text": "I hate this terrible product",
+    "label": "negative"
+  },
+  {
+    "id": 12,
+    "text": "The support was rude and unhelpful",
+    "label": "negative"
+  },
+  {
+    "id": 13,
+    "text": "The app is slow and difficult to use",
+    "label": "negative"
+  },
+  {
+    "id": 14,
+    "text": "A broken product and a poor experience",
+    "label": "negative"
+  },
+  {
+    "id": 15,
+    "text": "This was a waste of time",
+    "label": "negative"
+  },
+  {
+    "id": 16,
+    "text": "The worst service, very disappointing",
+    "label": "negative"
+  },
+  {
+    "id": 17,
+    "text": "The delivery was late and annoying",
+    "label": "negative"
+  },
+  {
+    "id": 18,
+    "text": "I had an awful problem with the order",
+    "label": "negative"
+  },
+  {
+    "id": 19,
+    "text": "I do not recommend this service",
+    "label": "negative"
+  },
+  {
+    "id": 20,
+    "text": "I am sad about this bad experience",
+    "label": "negative"
+  },
+  {
+    "id": 21,
+    "text": "The package arrived yesterday",
+    "label": "neutral"
+  },
+  {
+    "id": 22,
+    "text": "The meeting is scheduled for Monday",
+    "label": "neutral"
+  },
+  {
+    "id": 23,
+    "text": "There are three items in the box",
+    "label": "neutral"
+  },
+  {
+    "id": 24,
+    "text": "The device has a blue screen",
+    "label": "neutral"
+  }
+]

@@ -1,0 +1,168 @@
+{
+  "model_version": "baseline",
+  "cases": 24,
+  "metrics": {
+    "accuracy": 0.9583333333333334,
+    "macro_f1": 0.9665831244778612
+  },
+  "thresholds": {
+    "accuracy": 0.8,
+    "macro_f1": 0.75
+  },
+  "gate": "PASS",
+  "predictions": [
+    {
+      "id": 1,
+      "expected": "positive",
+      "predicted": "positive"
+    },
+    {
+      "id": 2,
+      "expected": "positive",
+      "predicted": "positive"
+    },
+    {
+      "id": 3,
+      "expected": "positive",
+      "predicted": "positive"
+    },
+    {
+      "id": 4,
+      "expected": "positive",
+      "predicted": "positive"
+    },
+    {
+      "id": 5,
+      "expected": "positive",
+      "predicted": "positive"
+    },
+    {
+      "id": 6,
+      "expected": "positive",
+      "predicted": "positive"
+    },
+    {
+      "id": 7,
+      "expected": "positive",
+      "predicted": "positive"
+    },
+    {
+      "id": 8,
+      "expected": "positive",
+      "predicted": "positive"
+    },
+    {
+      "id": 9,
+      "expected": "positive",
+      "predicted": "positive"
+    },
+    {
+      "id": 10,
+      "expected": "positive",
+      "predicted": "positive"
+    },
+    {
+      "id": 11,
+      "expected": "negative",
+      "predicted": "negative"
+    },
+    {
+      "id": 12,
+      "expected": "negative",
+      "predicted": "negative"
+    },
+    {
+      "id": 13,
+      "expected": "negative",
+      "predicted": "negative"
+    },
+    {
+      "id": 14,
+      "expected": "negative",
+      "predicted": "negative"
+    },
+    {
+      "id": 15,
+      "expected": "negative",
+      "predicted": "negative"
+    },
+    {
+      "id": 16,
+      "expected": "negative",
+      "predicted": "negative"
+    },
+    {
+      "id": 17,
+      "expected": "negative",
+      "predicted": "negative"
+    },
+    {
+      "id": 18,
+      "expected": "negative",
+      "predicted": "negative"
+    },
+    {
+      "id": 19,
+      "expected": "negative",
+      "predicted": "positive"
+    },
+    {
+      "id": 20,
+      "expected": "negative",
+      "predicted": "negative"
+    },
+    {
+      "id": 21,
+      "expected": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "id": 22,
+      "expected": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "id": 23,
+      "expected": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "id": 24,
+      "expected": "neutral",
+      "predicted": "neutral"
+    }
+  ],
+  "classification_report": {
+    "negative": {
+      "precision": 1.0,
+      "recall": 0.9,
+      "f1-score": 0.9473684210526315,
+      "support": 10.0
+    },
+    "neutral": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "positive": {
+      "precision": 0.9090909090909091,
+      "recall": 1.0,
+      "f1-score": 0.9523809523809523,
+      "support": 10.0
+    },
+    "accuracy": 0.9583333333333334,
+    "macro avg": {
+      "precision": 0.9696969696969697,
+      "recall": 0.9666666666666667,
+      "f1-score": 0.9665831244778612,
+      "support": 24.0
+    },
+    "weighted avg": {
+      "precision": 0.962121212121212,
+      "recall": 0.9583333333333334,
+      "f1-score": 0.9582289055973267,
+      "support": 24.0
+    }
+  }
+}
